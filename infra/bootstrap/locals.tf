@@ -7,7 +7,7 @@ locals {
     name = "tfstate"
 
     # bucket = "${local.namespace}-tfstate-{UNIQUE-S3BUCKET-PREFIX}"
-    bucket = "${local.namespace}-tfsate-kdt24"
+    bucket = "${local.namespace}-tfstate-kdt24"
 
     versioning_configuration = {
       status = "Enabled"
